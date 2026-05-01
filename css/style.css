@@ -1,0 +1,348 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.header-content{
+    background-color: rgba(13, 13, 13, 0.921);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 30px;
+
+}
+.logo i{
+    font-size: 18px;
+}
+.logo span{
+    font-size: 27px;
+    font-weight: 700;
+}
+.manu-bar i{
+    margin-right: 10px;
+}
+.manu-bar span{
+    margin-right:13px;
+}
+
+.manu-bar a{
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+
+}
+.manu-bar a span{
+    font-weight: bolder;
+}
+.manu-bar .btn{
+    background: #f78d0b;
+    color: white;
+    padding: 11px 26px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-left: 16px;
+    
+}
+.manu-bar .btn:hover{
+    opacity: 0.7;
+}
+.Two-side{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    gap: 10px;
+    margin: 0px 30px;
+    font-weight: bold;
+}
+.right-side{
+    display: flex;
+    gap: 30px;
+}
+
+.left-side{
+    display: flex;
+    gap: 40px;
+}
+.centre-side{
+    color: white;
+    margin: 90px;
+}
+.centre-side a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    border: 1px solid;
+    padding: 14px;
+    display: list-item;
+    width: 608px;
+    border-radius: 30px;
+    background-color: white;
+    margin-top: 0px;
+}
+
+.merge-btn .btn-2{
+    background: #f78d0b;
+    color: white;
+    padding: 11px 26px;
+    border: none;
+    border-radius: 20px;
+    margin: 3px -104px;
+     
+   
+    
+}
+.merge-btn{
+    display: flex;
+}
+.centre-side i{
+    font-size: 20px;
+}
+.centre-side  span{
+    font-size: 30px
+}
+.centre-side h1{
+    font-size: 50px;
+    margin-top: 34px;
+}
+.col-3 .card img{
+    margin-left: 9px;
+    margin-top: 40px;
+}
+.section-2{
+    background-color: #3a190b;
+}
+
+.card{
+    background-color:hsl(0deg 0% 100% / 11%) !important;
+    border-radius: 5px;
+    
+}
+.card-body h4{
+    color: white;
+    font-weight: 700;
+}
+.card-body p{
+    color: white;
+    font-weight: 500;
+}
+
+.col-12 h1{
+    margin-top:41px;
+    padding: 27px;
+}
+.section-4{
+    background-color: #3a190b;
+}
+.section-4 h1{
+    color: white;
+    font-weight: 700;
+    font-size: 41px;
+    margin: 98px;
+    padding-top: 70px;
+}
+
+
+.card-body a{
+    background-color: #3a190b;
+        border: 1px solid;
+    border-radius: 27px;
+    padding: 10px;
+
+}
+.card-body span{
+    color: white;
+    text-decoration: underline;
+    margin-left: 57px;
+    font-size: 20px;
+}
+
+.card-type h5{
+    color: white;
+    margin: 28px 0px 21px 28px;
+}
+
+
+    
+
+
+.icon-part .col-2{
+    border-radius: 77px;
+    border: 1px solid;
+    height: 119px;
+    width: 118px;
+    margin: 20px;
+    
+}
+.icon-part .col-2 img{
+    align-items: center;
+    height: 60px;
+     margin-left: 13px;
+        
+}
+.icon-part .col-2 p{
+    text-align: center;
+}
+.main-section-5 h2{
+    margin: 50px 0px 50px 120px;
+    font-weight: 700;
+
+
+}
+.col-4 img{
+    border: none;
+    border-radius: 15px;
+}
+.col-4 h5{
+    margin-top: -347px;
+    color: white;
+    font-weight: 700;
+    margin-left: 27px
+}
+.col-4 h5 span{
+    color: #f778ba;
+}
+.section-6 h1{
+    margin-left: 81px;
+    margin-top: 82px;
+}
+
+
+.images-section img{
+    background: white;
+    border-radius: 38px;
+    color: white;
+    box-shadow: 0px 0px 7px silver;
+    border: none;
+    margin: 15px;
+    
+}
+
+.images-section span{
+   color: #51200b;
+    font-size: 26px;
+    font-weight: 500;
+}
+.images-1-section img{
+    height: 400px;
+    margin-top: 80px;
+}
+.section-7{
+    background-color: #f7f2f0;
+    text-align: center;
+}
+.section-part-7 h1{
+    color: #51200b;
+    font-size: 43px;
+    font-weight: 600;
+}
+.section-part-7 p{
+    font-size: 20px;
+    font-weight: 400;
+}
+.section-part-7 a{
+    color: #51200b;
+    font-size: 23px;
+    font-weight: 600;
+}
+.section-part-8{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+    box-shadow: 0px 0px 8px ;
+    margin: 70px 70px;
+    padding: 70px 0px;
+    border: none;
+    border-radius: 10px;
+}
+.section-part-9 img{
+    margin-left: 80px;
+} 
+.section-part-10{
+    margin-right: 170px;
+}
+.section-part-11{
+    margin-right: 50px;
+    text-align: center;
+}
+.section-part-12{
+    background-color:#51200b;
+    color: white;
+    text-align: center;
+    padding: 70px 0px;
+}
+.section-part-12 h1{
+        font-size: 50px;
+    font-weight: 600;
+}
+.section-part-12 p{
+        margin-top: -20px;
+}
+.btn-5{
+        color: white;
+    background: #e16f1d;
+    padding: 14px 52px;
+    border: none;
+    margin-top: 20px;
+    border-radius: 35px;
+}
+
+.heading-3{
+    display:flex;
+    justify-content: space-between;
+    margin: 40px 60px ;
+    
+}
+.heading-3 h2{
+    color: black;
+    font-weight: 600;
+}
+.heading-3 a{
+    color: black;
+}
+.my-reigon img{
+    height: 56px;
+    align-items: center;
+     background-color: white;
+    box-shadow: 0px 0px 4px ;
+    border-radius: 36px;
+    
+}
+.my-reigon p{
+   margin-top: 10px;
+   margin-left: 5px;
+}
+.footer-0{
+    display: flex;
+    justify-content: space-between;
+    margin:0px 30px;
+    margin-top: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+    
+    
